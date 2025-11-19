@@ -1,0 +1,9 @@
+ @media (max-width: 576px) {
+      .contact-form {
+        padding: 1rem !important;
+        text-align: center;
+      }
+      .contact-form .form-control {
+        margin-bottom: 1rem;
+      }
+    }

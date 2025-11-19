@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart Page</title>
+    <link rel="stylesheet" href="Thememarket_home.css">
+    <link rel="stylesheet" href="Themesmarket.Signin.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark p-4">
+        <div class="container justify-content-between">
+            <a class="navbar-brand fst-italic fs-3" href="#">ThemeMarket</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link fs-4 fw-bold" href="index.html">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link fs-4 fw-bold" href="Themesmarket_Themes.html">Themes</a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="#">Business Themes</a></li>
+                            <li><a class="dropdown-item" href="#">Portfolio Themes</a></li>
+                            <li><a class="dropdown-item" href="#">Blog Themes</a></li>
+                            <li><a class="dropdown-item" href="#">E-Commerce Themes</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link fs-4 fw-bold" href="Themesmarket_Template.html">Template</a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="#">Html Templates</a></li>
+                            <li><a class="dropdown-item" href="#">Landing Page Templates</a></li>
+                            <li><a class="dropdown-item" href="#">UI Kits</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link fs-4 fw-bold" href="Thememarket_Aboutus.html">About Us</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link fs-4 fw-bold" href="Themesmarket_Contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item mt-2 "> <button type="button" class="dropdown-item fs-3 fw-bold "
+                            data-bs-toggle="modal" data-bs-target="#exampleModal">
+                            <i class='bx bxs-user-circle' style='color:#43d84b'></i>
+                        </button></li>
+                    <li class="nav-item"><a class="nav-link active fs-3 fw-bold" href="Themesmarket_Cart.html"><i
+                                class='bx bxs-cart-alt' style='color:#44e04c'></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="auth-container row position-relative">
+                        <div class="col-md-6 p-0">
+                            <div class="left-bg w-100 h-100">
+                                <div class="circle big"></div>
+                                <div class="circle mid"></div>
+                                <div class="circle small"></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 p-5">
+                            <h2 class="fw-bold mb-4 text-center">Sing in</h2>
+
+                            <form>
+                                <div class="mb-3">
+                                    <input type="text" class="form-control p-3" placeholder="Full name">
+                                </div>
+
+                                <div class="mb-3">
+                                    <input type="email" class="form-control p-3" placeholder="Email">
+                                </div>
+
+                                <div class="form-check mb-3">
+                                    <input class="form-check-input" type="checkbox" id="terms">
+                                    <label class="form-check-label" for="terms">
+                                        I understood the <a href="#">terms & policy</a>.
+                                    </label>
+                                </div>
+                                <button class="submit-btn">Create Account</button>
+
+                                <div class="divider">OR</div>
+
+                                <button type="button" class="google-btn">
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg"
+                                        width="22" class="me-2">
+                                    Sign in with Google
+                                </button>
+
+                                <p class="mt-4 text-center">
+                                    Already have an account ?
+                                    <a href="#" class="text-danger fw-bold">Log in</a>
+                                </p>
+                            </form>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <section class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content container">
+            <h1 class="fw-bold mb-4">We'd Love to Hear From You</h1>
+            <form class="d-flex justify-content-center " role="search">
+                <input class="form-control me-2 border-dark p-3 w-50  rounded-3" type="search"
+                    placeholder="Search for WordPress, E-Commerce..." aria-label="Search" />
+                <button class="btn btn-success" type="submit">Search</button>
+            </form>
+        </div>
+    </section>
+    <h2 class="text-center fw-bold mt-3 p-4 border border-dark" style="color:#080d6b ; background-color:lightgray;">
+        Shopping Cart</h2>
+    <div class="container mt-3">
+        <div class="row">
+            <div class="col-md-7">
+                <img src="images/Cart.jpg" class="w-100" alt="Image">
+            </div>
+            <div class="col-md-5">
+                <img src="images/Cart2.jpg" class="w-50" alt="Image">
+            </div>
+        </div>
+    </div>
+    <footer class="footer py-5 mt-5" style="background-color: #080d6b;">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-md-5">
+                    <h3 class="navbar-brand fw-bold fst-italic fs-4" href="#">ThemeMarket</h3><br>
+                    <a href="#" class="text-decoration-none text-white">All items</a><br>
+                    <a href="#" class="text-decoration-none text-white">WordPress Themes</a><br>
+                    <a href="#" class="text-decoration-none text-white">HTML Templates</a><br>
+                    <a href="#" class="text-decoration-none text-white">UI Templates</a><br>
+                    <a href="#" class="text-decoration-none text-white">Plugins</a><br>
+                </div>
+
+                <div class="col-md-2">
+                    <a class="fw-bold  text-white">Company</a><br><br>
+                    <a href="#" class="text-decoration-none text-white ">About</a><br>
+                    <a href="#" class="text-decoration-none text-white">Careers</a><br>
+                    <a href="#" class="text-decoration-none text-white">Contact</a><br>
+                    <a href="#" class="text-decoration-none text-white">Press</a><br>
+                    <a href="#" class="text-decoration-none text-white">Blog</a><br>
+                </div>
+
+                <div class="col-md-2 ">
+                    <a class="fw-bold text-white">Support</a><br><br>
+                    <a href="#" class="text-decoration-none text-white">Help Center</a><br>
+                    <a href="#" class="text-decoration-none text-white">Documentation</a><br>
+                    <a href="#" class="text-decoration-none text-white">Venues Planner</a><br>
+                    <a href="#" class="text-decoration-none text-white">Forums</a><br>
+                    <a href="#" class="text-decoration-none text-white">Contact Support</a><br>
+                </div>
+                <div class="col-md-2">
+                    <a class="fw-bold text-white">Legal</a><br><br>
+                    <a href="#" class="text-decoration-none text-white">Terms of Service</a><br>
+                    <a href="#" class="text-decoration-none text-white">Privacy Policy</a><br>
+                    <a href="#" class="text-decoration-none text-white">License Agreement</a><br>
+                    <p class="text-white mt-4 fs-2">
+                        <i class='bx bxl-facebook-square'></i>
+                        <i class='bx bxl-instagram'></i>
+                        <i class='bx bxl-twitter'></i>
+                        <i class='bx bxl-linkedin-square'></i>
+                    </p>
+                </div>
+            </div>
+            <hr class="text-white">
+            <p class="text-center text-white"> © 2025 ThemeMarket. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+</body>
+
+</html>

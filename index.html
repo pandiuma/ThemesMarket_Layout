@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thememarket Home Page</title>
+    <link rel="stylesheet" href="Thememarket_home.css">
+    <link rel="stylesheet" href="Themesmarket.Signin.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark p-4">
+        <div class="container justify-content-between">
+            <a class="navbar-brand fst-italic fs-3" href="#">Thememarket</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active fs-4 fw-bold" href="index.html">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link fs-4 fw-bold" href="Themesmarket_Themes.html">Themes</a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="#">Business Themes</a></li>
+                            <li><a class="dropdown-item" href="#">Portfolio Themes</a></li>
+                            <li><a class="dropdown-item" href="#">Blog Themes</a></li>
+                            <li><a class="dropdown-item" href="#">E-Commerce Themes</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link fs-4 fw-bold" href="Themesmarket_Template.html">Template</a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="#">Html Templates</a></li>
+                            <li><a class="dropdown-item" href="#">Landing Page Templates</a></li>
+                            <li><a class="dropdown-item" href="#">UI Kits</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link fs-4 fw-bold" href="Thememarket_Aboutus.html">About Us</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link fs-4 fw-bold" href="Themesmarket_Contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item mt-2 "> <button type="button" class="dropdown-item fs-3 fw-bold "
+                            data-bs-toggle="modal" data-bs-target="#exampleModal">
+                            <i class='bx bxs-user-circle' style='color:#43d84b'></i>
+                        </button></li>
+                    <li class="nav-item"><a class="nav-link fs-3 fw-bold" href="Themesmarket_Cart.html"><i
+                                class='bx bxs-cart-alt' style='color:#44e04c'></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="auth-container row position-relative">
+                        <div class="col-md-6 p-0">
+                            <div class="left-bg w-100 h-100">
+                                <div class="circle big"></div>
+                                <div class="circle mid"></div>
+                                <div class="circle small"></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 p-5">
+                            <h2 class="fw-bold mb-4 text-center">Sing in</h2>
+
+                            <form>
+                                <div class="mb-3">
+                                    <input type="text" class="form-control p-3" placeholder="Full name">
+                                </div>
+
+                                <div class="mb-3">
+                                    <input type="email" class="form-control p-3" placeholder="Email">
+                                </div>
+
+                                <div class="form-check mb-3">
+                                    <input class="form-check-input" type="checkbox" id="terms">
+                                    <label class="form-check-label" for="terms">
+                                        I understood the <a href="#">terms & policy</a>.
+                                    </label>
+                                </div>
+                                <button class="submit-btn">Create Account</button>
+
+                                <div class="divider">OR</div>
+
+                                <button type="button" class="google-btn">
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg"
+                                        width="22" class="me-2">
+                                    Sign in with Google
+                                </button>
+
+                                <p class="mt-4 text-center">
+                                    Already have an account ?
+                                    <a href="#" class="text-danger fw-bold">Log in</a>
+                                </p>
+                            </form>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container mt-5">
+        <div class="d-flex justify-content-between align-items-center">
+            <div class="about-card">
+                <div class="row align-items-center g-5">
+                    <div class="col-md-6">
+                        <div class="d-flex justify-content-center">
+                            <p class="text-center text-white p-2 rounded-3 shadow w-75"
+                                style="background-color:#080d6b ;">50,000+ Premium Templates Available</p>
+                        </div>
+                        <h1 class="text-center fw-bold">Build Stunning</h1>
+                        <h1 class="text-center fw-bold " style="color:#834fea ; ">Websites Faster</h1>
+                        <p class="text-center fs-5  mt-3">
+                            Access thousands of professionally designed WordPress themes and templates. Launch your
+                            dream website in minutes, not months</p>
+                        <form class="d-flex " role="search">
+                            <input class="form-control me-2 border-dark p-3 " type="search"
+                                placeholder="Search for WordPress,E-Commerce... " aria-label="Search" />
+                            <button class="btn btn-success" type="submit">Search</button>
+                        </form>
+                        <div class="row mt-5">
+                            <div class="col">
+                                <img src="images/Home_img.jpg" class="" style="width: 200px;" alt="Home">
+                            </div>
+                            <div class="col">
+                                <p class="fs-6"><strong>12M+ Users </strong> Trusted worldwide
+                                </p>
+                            </div>
+                            <div class="col">
+                                <p><strong> <i class='bx bx-time-five' style='color:#229535'></i> 4.9/5
+                                        Rating</strong>
+                                    From 50k reviews</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 ">
+                        <div class="row">
+                            <div class="col-md-5">
+                                <img src="images/home.jpg" alt="Themes_page " class="card-img-top product-img rounded-4  ">
+                            </div>
+                            <div class="col-md-6">
+                                <img src="images/home1.jpg" alt="Themes_page " class="card-img-top product-img rounded-4 ">
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col">
+                                <img src="images/home2.jpg" alt="Themes_page " class="card-img-top product-img rounded-4">
+                            </div>
+                        </div>
+                        <div class="row d-flex justify-content-center">
+                            <div class="col-md-5">
+                                <img src="images/home3.jpg" alt="Themes_page " class="card-img-top product-img rounded-4  ">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container mt-4">
+        <div class="d-flex justify-content-center ">
+            <h3 class="text-center text-white fw-bold p-2 rounded-4 " style="background-color:#834fea; ">Browse by
+                Category</h3>
+        </div>
+        <p class="text-center mt-3 fs-5">Find the perfect template for your project</p>
+    </div>
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <div class="testimonial-card p-3 shadow rounded-4 text-center border border-3">
+                        <img src="images/category1.jpg" class="shadow rounded-3 mb-2 w-25" alt="profile">
+                        <h5 class="fw-bold mb-0">Word Press</h5>
+                        <p class="text-muted  mt-2">14,289 Items</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="testimonial-card p-3 shadow rounded-4 text-center border border-3">
+                        <img src="images/category2.jpg" class="shadow rounded-3 mb-2 w-25" alt="profile">
+                        <h5 class="fw-bold mb-0">e Commerce</h5>
+                        <p class="text-muted mt-2">8,562 Items</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="testimonial-card p-3 shadow rounded-4 text-center border border-3">
+                        <img src="images/category3.jpg" class="shadow rounded-3 mb-2 w-25" alt="profile">
+                        <h5 class="fw-bold mb-0">Photography</h5>
+                        <p class="text-muted mt-2">3,421 Items</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="testimonial-card p-3 shadow rounded-4 text-center border border-3">
+                        <img src="images/category4.jpg" class="shadow rounded-3 mb-2 w-25" alt="profile">
+                        <h5 class="fw-bold mb-0">Business</h5>
+                        <p class="text-muted mt-2">9,156 Items</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-4 mt-3">
+                <div class="col-md-3">
+                    <div class="testimonial-card p-3 shadow rounded-4 text-center border border-3">
+                        <img src="images/category5.jpg" class="shadow rounded-3 mb-2 w-25" alt="profile">
+                        <h5 class="fw-bold mb-0">Blog Magazine</h5>
+                        <p class="text-muted mt-2">5,234 Items</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="testimonial-card p-3 shadow rounded-4 text-center border border-3">
+                        <img src="images/category6.jpg" class="shadow rounded-3 mb-2 w-25" alt="profile">
+                        <h5 class="fw-bold mb-0">Mobile Apps</h5>
+                        <p class="text-muted mt-2">2,890 Items</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="testimonial-card p-3 shadow rounded-4 text-center border border-3">
+                        <img src="images/category7.jpg" class="shadow rounded-3 mb-2 w-25" alt="profile">
+                        <h5 class="fw-bold mb-0">Marketing</h5>
+                        <p class="text-muted mt-2">4,567 Items</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="testimonial-card p-3 shadow rounded-4 text-center border border-3">
+                        <img src="images/category8.jpg" class="shadow rounded-3 mb-2 w-25" alt="profile">
+                        <h5 class="fw-bold mb-0">Technology</h5>
+                        <p class="text-muted mt-2">6,123 Items</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="container mt-4">
+        <div class="d-flex justify-content-center ">
+            <h3 class="text-center text-white fw-bold p-2 rounded-4 " style="background-color:#834fea; ">Featured
+                WordPress Themes</h3>
+        </div>
+        <p class="text-center mt-3 fs-5">Every week, our staff personally hand-pick some of the<br> best new website
+            themes from our collection.</p>
+        <div class=" d-flex justify-content-end">
+            <a class="btn btn-success" href="Themesmarket_Themes.html" role="button">View all Featured Themes</a>
+        </div>
+    </div>
+    <div class="container">
+        <div class="row mt-4">
+            <div class="col-md-4 g-1">
+                <div class="card product-card shadow border-1 rounded-4" style="width: 320px;">
+                    <img src="images/Themes1.jpg" class="card-img-top product-img" alt="Themes">
+                    <div class="card-body text-center">
+                        <h6 class="card-title fw-bold">Flatsome - Multi-Purpose</h6>
+                        <p class="mb-2">by UX-themes</p>
+                        <hr>
+                        <div class="row">
+                            <div class="col">
+                                <h5 class="fw-bold mb-3">$99</h5>
+                                <div class="text-warning me-1">
+                                    ★★★★☆<span class="text-muted ms-1">6</span>
+                                </div>
+                                <p class="text-muted small mb-1">205 Sales</p>
+                            </div>
+                            <div class="col">
+                                <div class="d-flex justify-content-center">
+                                    <button class="btn btn-outline-primary d-flex align-items-center">
+                                        <i class='bx bxs-cart-alt' style='color:#080d6b'></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <button class="btn btn-outline-primary" style="color: #080d6b;">
+                                    Live Preview
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 g-1">
+                <div class="card product-card shadow border-1 rounded-4" style="width: 320px;">
+                    <img src="images/Themes2.jpg" class="card-img-top product-img" alt="Themes">
+                    <div class="card-body text-center">
+                        <h6 class="card-title fw-bold">Flatsome - Multi-Purpose</h6>
+                        <p class="mb-2">by UX-themes</p>
+                        <hr>
+                        <div class="row">
+                            <div class="col">
+                                <h5 class="fw-bold mb-3">$12</h5>
+                                <div class="text-warning me-1">
+                                    ★★★★☆<span class="text-muted ms-1">6</span>
+                                </div>
+                                <p class="text-muted small mb-1">205 Sales</p>
+                            </div>
+                            <div class="col">
+                                <div class="d-flex justify-content-center">
+                                    <button class="btn btn-outline-primary d-flex align-items-center">
+                                        <i class='bx bxs-cart-alt' style='color:#080d6b'></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <button class="btn btn-outline-primary" style="color: #080d6b;">
+                                    Live Preview
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 g-1">
+                <div class="card product-card shadow border-1 rounded-4" style="width: 320px;">
+                    <img src="images/Themes4.jpg" class="card-img-top product-img" alt="Themes">
+                    <div class="card-body text-center">
+                        <h6 class="card-title fw-bold">Avada-Website for Builder</h6>
+                        <p class=" mb-2">by ThemeFusion</p>
+                        <hr>
+                        <div class="row">
+                            <div class="col">
+                                <h5 class="fw-bold mb-3">$12</h5>
+                                <div class="text-warning me-1">
+                                    ★★★★☆<span class="text-muted ms-1">6</span>
+                                </div>
+                                <p class="text-muted small mb-1">205 Sales</p>
+                            </div>
+                            <div class="col">
+                                <div class="d-flex justify-content-center">
+                                    <button class="btn btn-outline-primary d-flex align-items-center">
+                                        <i class='bx bxs-cart-alt' style='color:#080d6b'></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <button class="btn btn-outline-primary" style="color: #080d6b;">
+                                    Live Preview
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="row mt-4">
+            <div class="col-md-4 g-1">
+                <div class="card product-card shadow border-1 rounded-4" style="width: 320px;">
+                    <img src="images/Temp12.jpg" class="card-img-top product-img" alt="Template">
+                    <div class="card-body text-center">
+                        <h6 class="card-title fw-bold">AdminPro - Dashboard UI Kit</h6>
+                        <p class="mb-2">by UX-themes</p>
+                        <hr>
+                        <div class="row">
+                            <div class="col">
+                                <h5 class="fw-bold">$99</h5>
+                                <div class="text-warning me-1">
+                                    ★★★★☆ <span class="text-muted ms-1">6</span>
+                                </div>
+                                <p class="text-muted small mb-0">205 Sales</p>
+                            </div>
+                            <div class="col">
+                                <div class="d-flex justify-content-center">
+                                    <button class="btn btn-outline-primary d-flex align-items-center">
+                                        <i class='bx bxs-cart-alt' style='color:#080d6b'></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <button class="btn btn-outline-primary" style="color: #080d6b;">
+                                    Live Preview
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 g-1">
+                <div class="card product-card shadow border-1 rounded-4" style="width: 320px;">
+                    <img src="images/Themes6.jpg" class="card-img-top product-img" alt="Themes">
+                    <div class="card-body text-center">
+                        <h6 class="card-title fw-bold">Uncode-Creative Muiltiuse</h6>
+                        <p class="mb-2">by UX-themes</p>
+                        <hr>
+                        <div class="row">
+                            <div class="col">
+                                <h5 class="fw-bold mb-3">$12</h5>
+                                <div class="text-warning me-1">
+                                    ★★★★☆<span class="text-muted ms-1">6</span>
+                                </div>
+                                <p class="text-muted small mb-1">205 Sales</p>
+                            </div>
+                            <div class="col">
+                                <div class="d-flex justify-content-center">
+                                    <button class="btn btn-outline-primary d-flex align-items-center">
+                                        <i class='bx bxs-cart-alt' style='color:#080d6b'></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <button class="btn btn-outline-primary" style="color: #080d6b;">
+                                    Live Preview
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 g-1">
+                <div class="card product-card shadow border-1 rounded-4" style="width: 320px;">
+                    <img src="images/Themes19.jpg" class="card-img-top product-img" alt="Themes">
+                    <div class="card-body text-center">
+                        <h6 class="card-title fw-bold">Porto-HTML Code</h6>
+                        <p class="mb-2">by P-THEMES</p>
+                        <hr>
+                        <div class="row">
+                            <div class="col">
+                                <h5 class="fw-bold mb-3">$12</h5>
+                                <div class="text-warning me-1">
+                                    ★★★★☆<span class="text-muted ms-1">6</span>
+                                </div>
+                                <p class="text-muted small mb-1">205 Sales</p>
+                            </div>
+                            <div class="col">
+                                <div class="d-flex justify-content-center">
+                                    <button class="btn btn-outline-primary d-flex align-items-center">
+                                        <i class='bx bxs-cart-alt' style='color:#080d6b'></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <button class="btn btn-outline-primary" style="color: #080d6b;">
+                                    Live Preview
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container mt-4">
+        <div class="d-flex justify-content-center ">
+            <h3 class="text-center text-white fw-bold p-2 rounded-4 " style="background-color:#834fea; ">Featured
+                Trending Collections</h3>
+        </div>
+        <p class="text-center mt-3 fs-5">Curated collections from our exports</p>
+        <div class="row mt-4">
+            <div class="col-md-4">
+                <img src="images/Trending1.jpg" class="card-img-top product-img rounded-4 w-75" alt="Trending">
+            </div>
+            <div class="col-md-4">
+                <img src="images/Trending2.jpg" class="card-img-top product-img rounded-4 w-75" alt="Trending">
+            </div>
+            <div class="col-md-4">
+                <img src="images/Trending3.jpg" class="card-img-top product-img rounded-4 w-75" alt="Trending">
+            </div>
+        </div>
+    </div>
+    <div class="container mt-5 p-4" style="background-color: #834fea;">
+        <h2 class="text-white text-center">Trusted by Millions Worldwide</h2>
+        <p class="text-white text-center fs-5 fw-bold">Join the largest digital marketplace community</p>
+        <div class="row mt-4">
+            <div class="col">
+                <h3 class="text-white">12M+</h3>
+                <p class="text-white fs-5 fw-bold">Community Members</p>
+            </div>
+            <div class="col">
+                <h3 class="text-white">50K+</h3>
+                <p class="text-white fs-5 fw-bold">Digital Products</p>
+            </div>
+            <div class="col">
+                <h3 class="text-white">500M+</h3>
+                <p class="text-white fs-5 fw-bold">Total Downloads</p>
+            </div>
+            <div class="col">
+                <h3 class="text-white">15K+</h3>
+                <p class="text-white fs-5 fw-bold">Elite Authors</p>
+            </div>
+        </div>
+    </div>
+    <div class="container mt-4">
+        <div class="d-flex justify-content-center ">
+            <h3 class="text-center text-white fw-bold p-2 rounded-4 " style="background-color:#834fea; ">Featured
+                Best Sellers</h3>
+        </div>
+        <p class="text-center mt-3 fs-5">Top Selling items this period</p>
+        <div class="row mt-4">
+            <div class="col-md-4 g-1">
+                <div class="card product-card shadow border-1 rounded-4" style="width: 320px;">
+                    <img src="images/Temp4.jpg" class="card-img-top product-img" alt="Template">
+                    <div class="card-body text-center">
+                        <h6 class="card-title fw-bold">Flatsome - Multi-Purpose</h6>
+                        <p class="mb-2">by UX-themes</p>
+                        <hr>
+                        <div class="row">
+                            <div class="col">
+                                <h5 class="fw-bold">$99</h5>
+                                <div class="text-warning me-1">
+                                    ★★★★☆ <span class="text-muted ms-1">6</span>
+                                </div>
+                                <p class="text-muted small mb-0">205 Sales</p>
+                            </div>
+                            <div class="col">
+                                <div class="d-flex justify-content-center">
+                                    <button class="btn btn-outline-primary d-flex align-items-center">
+                                        <i class='bx bxs-cart-alt' style='color:#080d6b'></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <button class="btn btn-outline-primary" style="color: #080d6b;">
+                                    Live Preview
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 g-1">
+                <div class="card product-card shadow border-1 rounded-4" style="width: 320px;">
+                    <img src="images/Temp5.jpg" class="card-img-top product-img" alt="Template">
+                    <div class="card-body text-center">
+                        <h6 class="card-title fw-bold">Food Delivery Website</h6>
+                        <p class="mb-2">by UX-themes</p>
+                        <hr>
+                        <div class="row">
+                            <div class="col">
+                                <h5 class="fw-bold">$99</h5>
+                                <div class="text-warning me-1">
+                                    ★★★★☆ <span class="text-muted ms-1">6</span>
+                                </div>
+                                <p class="text-muted small mb-0">205 Sales</p>
+                            </div>
+                            <div class="col">
+                                <div class="d-flex justify-content-center">
+                                    <button class="btn btn-outline-primary d-flex align-items-center">
+                                        <i class='bx bxs-cart-alt' style='color:#080d6b'></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <button class="btn btn-outline-primary" style="color: #080d6b;">
+                                    Live Preview
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 g-1">
+                <div class="card product-card shadow border-1 rounded-4" style="width: 320px;">
+                    <img src="images/Temp6.jpg" class="card-img-top product-img" alt="Template">
+                    <div class="card-body text-center">
+                        <h6 class="card-title fw-bold">AdminPro - Dashboard UI Kit</h6>
+                        <p class="mb-2">by UX-themes</p>
+                        <hr>
+                        <div class="row">
+                            <div class="col">
+                                <h5 class="fw-bold">$99</h5>
+                                <div class="text-warning me-1">
+                                    ★★★★☆ <span class="text-muted ms-1">6</span>
+                                </div>
+                                <p class="text-muted small mb-0">205 Sales</p>
+                            </div>
+                            <div class="col">
+                                <div class="d-flex justify-content-center">
+                                    <button class="btn btn-outline-primary d-flex align-items-center">
+                                        <i class='bx bxs-cart-alt' style='color:#080d6b'></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <button class="btn btn-outline-primary" style="color: #080d6b;">
+                                    Live Preview
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container mt-4">
+        <div class="d-flex justify-content-center ">
+            <h3 class="text-center text-white fw-bold p-2 rounded-4 " style="background-color:#834fea; ">
+                New Arrivals</h3>
+        </div>
+        <p class="text-center mt-3 fs-5">Fresh templates added this week</p>
+        <div class="d-flex justify-content-end">
+            <a href="Themesmarket_Template.html"> <button type="button" class="btn btn-link fs-5 fw-bold"
+                    style="color: #43d84b; text-decoration: none;">View All <i class='bx bx-right-arrow-alt'
+                        style='color:#338423'></i></button></a>
+        </div>
+        <div class="row mt-4">
+            <div class="col-md-4 g-1">
+                <div class="card product-card shadow border-1 rounded-4" style="width: 320px;">
+                    <img src="images/Themes7.jpg" class="card-img-top product-img" alt="Themes">
+                    <div class="card-body text-center">
+                        <h6 class="card-title fw-bold">Zenix-Modern Dashboard</h6>
+                        <p class="mb-2">by DesignZone</p>
+                        <hr>
+                        <div class="row">
+                            <div class="col">
+                                <h5 class="fw-bold mb-3">$99</h5>
+                                <div class="text-warning me-1">
+                                    ★★★★☆<span class="text-muted ms-1">6</span>
+                                </div>
+                                <p class="text-muted small mb-1">205 Sales</p>
+                            </div>
+                            <div class="col">
+                                <div class="d-flex justify-content-center">
+                                    <button class="btn btn-outline-primary d-flex align-items-center">
+                                        <i class='bx bxs-cart-alt' style='color:#080d6b'></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <button class="btn btn-outline-primary" style="color: #080d6b;">
+                                    Live Preview
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 g-1">
+                <div class="card product-card shadow border-1 rounded-4" style="width: 320px;">
+                    <img src="images/Themes8.jpg" class="card-img-top product-img" alt="Themes">
+                    <div class="card-body text-center">
+                        <h6 class="card-title fw-bold">ShopMaster-Ulitimate E-Commerce</h6>
+                        <p class="mb-2">by ThemePure</p>
+                        <hr>
+                        <div class="row">
+                            <div class="col">
+                                <h5 class="fw-bold mb-3">$36</h5>
+                                <div class="text-warning me-1">
+                                    ★★★★☆<span class="text-muted ms-1">6</span>
+                                </div>
+                                <p class="text-muted small mb-1">205 Sales</p>
+                            </div>
+                            <div class="col">
+                                <div class="d-flex justify-content-center">
+                                    <button class="btn btn-outline-primary d-flex align-items-center">
+                                        <i class='bx bxs-cart-alt' style='color:#080d6b'></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <button class="btn btn-outline-primary" style="color: #080d6b;">
+                                    Live Preview
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 g-1">
+                <div class="card product-card shadow border-1 rounded-4" style="width: 320px;">
+                    <img src="images/Themes10.jpg" class="card-img-top product-img" alt="Themes">
+                    <div class="card-body text-center">
+                        <h6 class="card-title fw-bold">Blogify-Minimal Blog WordPress</h6>
+                        <p class="mb-2">by ThemeFusion</p>
+                        <hr>
+                        <div class="row">
+                            <div class="col">
+                                <h5 class="fw-bold mb-3">$25</h5>
+                                <div class="text-warning me-1">
+                                    ★★★★☆<span class="text-muted ms-1">6</span>
+                                </div>
+                                <p class="text-muted small mb-1">205 Sales</p>
+                            </div>
+                            <div class="col">
+                                <div class="d-flex justify-content-center">
+                                    <button class="btn btn-outline-primary d-flex align-items-center">
+                                        <i class='bx bxs-cart-alt' style='color:#080d6b'></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <button class="btn btn-outline-primary" style="color: #080d6b;">
+                                    Live Preview
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row mt-4">
+            <div class="col-md-4 g-1">
+                <div class="card product-card shadow border-1 rounded-4" style="width: 320px;">
+                    <img src="images/Themes17.jpg" class="card-img-top product-img" alt="Themes">
+                    <div class="card-body text-center">
+                        <h6 class="card-title fw-bold">LaunchPad-Saas Landing Page</h6>
+                        <p class="mb-2">by UX-themes</p>
+                        <hr>
+                        <div class="row">
+                            <div class="col">
+                                <h5 class="fw-bold mb-3">$22</h5>
+                                <div class="text-warning me-1">
+                                    ★★★★☆<span class="text-muted ms-1">6</span>
+                                </div>
+                                <p class="text-muted small mb-1">205 Sales</p>
+                            </div>
+                            <div class="col">
+                                <div class="d-flex justify-content-center">
+                                    <button class="btn btn-outline-primary d-flex align-items-center">
+                                        <i class='bx bxs-cart-alt' style='color:#080d6b'></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <button class="btn btn-outline-primary" style="color: #080d6b;">
+                                    Live Preview
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 g-1">
+                <div class="card product-card shadow border-1 rounded-4" style="width: 320px;">
+                    <img src="images/Themes18.jpg" class="card-img-top product-img" alt="Themes">
+                    <div class="card-body text-center">
+                        <h6 class="card-title fw-bold">AppFlow-Mobile App Showcase</h6>
+                        <p class="mb-2">by DigitalHub</p>
+                        <hr>
+                        <div class="row">
+                            <div class="col">
+                                <h5 class="fw-bold mb-3">$52</h5>
+                                <div class="text-warning me-1">
+                                    ★★★★☆<span class="text-muted ms-1">6</span>
+                                </div>
+                                <p class="text-muted small mb-1">205 Sales</p>
+                            </div>
+                            <div class="col">
+                                <div class="d-flex justify-content-center">
+                                    <button class="btn btn-outline-primary d-flex align-items-center">
+                                        <i class='bx bxs-cart-alt' style='color:#080d6b'></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <button class="btn btn-outline-primary" style="color: #080d6b;">
+                                    Live Preview
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 g-1">
+                <div class="card product-card shadow border-1 rounded-4" style="width: 320px;">
+                    <img src="images/Themes9.jpg" class="card-img-top product-img" alt="Themes">
+                    <div class="card-body text-center">
+                        <h6 class="card-title fw-bold">CreativeStudio-Agency</h6>
+                        <p class="mb-2">by P-THEMES</p>
+                        <hr>
+                        <div class="row">
+                            <div class="col">
+                                <h5 class="fw-bold mb-3">$15</h5>
+                                <div class="text-warning me-1">
+                                    ★★★★☆<span class="text-muted ms-1">6</span>
+                                </div>
+                                <p class="text-muted small mb-1">205 Sales</p>
+                            </div>
+                            <div class="col">
+                                <div class="d-flex justify-content-center">
+                                    <button class="btn btn-outline-primary d-flex align-items-center">
+                                        <i class='bx bxs-cart-alt' style='color:#080d6b'></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <button class="btn btn-outline-primary" style="color: #080d6b;">
+                                    Live Preview
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container mt-4">
+        <div class="d-flex justify-content-center ">
+            <h3 class="text-center text-white fw-bold p-2 rounded-4 mt-3" style="background-color:#834fea; ">
+                Why Choose Our Marketplace</h3>
+        </div>
+        <p class="text-center mt-3 fs-5">Everything you need to build amazing websites</p>
+    </div>
+    <div class="container" style="background-color:whitesmoke;">
+        <div class="row g-4 mt-3">
+            <div class="col-md-4">
+                <div class="testimonial-card p-3 shadow rounded-4 text-center border border-3">
+                    <img src="images/Home_sym1.jpg" class="mb-3 w-25" alt="profile">
+                    <h5 class="fw-bold mb-0">Quality Guaranteed</h5>
+                    <p class="mt-3"> All items are reviewed by our team to ensure the highest standards</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="testimonial-card p-3 shadow rounded-4 text-center border border-3">
+                    <img src="images/Home_sym2.jpg" class="mb-3 w-25" alt="profile">
+                    <h5 class="fw-bold mb-0">Instant Downloads</h5>
+                    <p class="mt-3">Get immediate access to your purchases, no waiting required</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-2">
+                <div class="testimonial-card p-3 shadow rounded-4 text-center border border-3">
+                    <img src="images/Home_sym3.jpg" class="mb-3 w-25" alt="profile">
+                    <h5 class="fw-bold mb-0">24/7 Support</h5>
+                    <p class="mt-3">Our dedicated support team is here to help you anytime</p>
+                </div>
+            </div>
+        </div>
+        <div class="row g-4 mt-3">
+            <div class="col-md-4">
+                <div class="testimonial-card p-3 shadow rounded-4 text-center border border-3">
+                    <img src="images/Home_sym4.jpg" class="mb-3 w-25" alt="profile">
+                    <h5 class="fw-bold mb-0">Regular Updates</h5>
+                    <p class="mt-3">Authors constantly update items with new features and fixes</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="testimonial-card p-3 shadow rounded-4 text-center border border-3">
+                    <img src="images/Home_sym5.jpg" class="mb-3 w-25" alt="profile">
+                    <h5 class="fw-bold mb-0">Elite Authors</h5>
+                    <p class="mt-3">Work with the best designers and developers in the industry</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-2">
+                <div class="testimonial-card p-3 shadow rounded-4 text-center border border-3">
+                    <img src="images/Home_sym6.jpg" class="mb-3 w-25" alt="profile">
+                    <h5 class="fw-bold mb-0">Great Value</h5>
+                    <p class="mt-3">Competitive pricing with frequent sales and special offers</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container p-4 mt-4 m-5 " style="background-color: #080d6b;">
+        <h2 class="text-white  text-center mt-3">Stay Updated</h2>
+        <p class="text-center text-white fs-5 mt-4">Get the latest themes, exclusive deals, and design
+            inspiration<br>
+            delivered to your inbox weekly</p>
+        <form class="d-flex justify-content-center " role="search">
+            <input class="form-control me-2 border-dark p-2 w-50  rounded-3" type="search"
+                placeholder="Enter your email" aria-label="Search" />
+            <button class="btn btn-success" type="submit">Subscribe</button>
+        </form>
+        <p class="text-center text-white mt-4">By subscribing, you agree to our Privacy Policy and consent to
+            receive
+            updates
+        </p>
+    </div>
+    <div class="container">
+        <div class="d-flex justify-content-center">
+            <h4 class="text-center text-white p-3 rounded-4 " style="background-color: #834fea;">What Our Customers
+                Say
+            </h4>
+        </div>
+        <p class="text-center fs-5 mt-4">Join thousands of satisfied Customers</p>
+    </div>
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="testimonial-card p-3 shadow rounded-4 text-center">
+                        <img src="images/sec1.jpg" class="rounded-circle mb-3 w-25" alt="profile">
+                        <h5 class="fw-bold mb-0">Sarah Johnson</h5>
+                        <p class="text-muted">Web Developer</p>
+                        <div class="text-warning fs-5 mb-3">
+                            ★★★★★
+                        </div>
+                        <p>
+                            The quality of themes on this marketplace is outstanding.
+                            I've built over 20 client sites using templates from here
+                            and they never disappoint.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card p-3 shadow rounded-4 text-center">
+                        <img src="images/sec2.jpg" class="rounded-circle mb-3 w-25" alt="profile">
+                        <h5 class="fw-bold mb-0">Michael Chen</h5>
+                        <p class="text-muted">Agency Owner</p>
+
+                        <div class="text-warning fs-5 mb-3">
+                            ★★★★★
+                        </div>
+
+                        <p>
+                            As an agency, we rely on high-quality templates to deliver projects
+                            quickly. The variety and quality are unmatched in the industry.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-2">
+                    <div class="testimonial-card p-3 shadow rounded-4 text-center">
+                        <img src="images/sec3.jpg" class="rounded-circle mb-3 w-25" alt="profile">
+                        <h5 class="fw-bold mb-0">Emily Rodriguez</h5>
+                        <p class="text-muted">Freelance Designer</p>
+
+                        <div class="text-warning fs-5 mb-3">
+                            ★★★★★
+                        </div>
+                        <p>
+                            I love how easy it is to customize these themes.
+                            The documentation is excellent and the author support is fantastic.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="footer py-5 mt-4" style="background-color: #080d6b;">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-md-5">
+                    <h3 class="navbar-brand fw-bold fst-italic fs-4" href="#">ThemeMarket</h3><br>
+                    <a href="#" class="text-decoration-none text-white">All items</a><br>
+                    <a href="#" class="text-decoration-none text-white">WordPress Themes</a><br>
+                    <a href="#" class="text-decoration-none text-white">HTML Templates</a><br>
+                    <a href="#" class="text-decoration-none text-white">UI Templates</a><br>
+                    <a href="#" class="text-decoration-none text-white">Plugins</a><br>
+                </div>
+
+                <div class="col-md-2">
+                    <a class="fw-bold  text-white">Company</a><br><br>
+                    <a href="#" class="text-decoration-none text-white ">About</a><br>
+                    <a href="#" class="text-decoration-none text-white">Careers</a><br>
+                    <a href="#" class="text-decoration-none text-white">Contact</a><br>
+                    <a href="#" class="text-decoration-none text-white">Press</a><br>
+                    <a href="#" class="text-decoration-none text-white">Blog</a><br>
+                </div>
+
+                <div class="col-md-2 ">
+                    <a class="fw-bold text-white">Support</a><br><br>
+                    <a href="#" class="text-decoration-none text-white">Help Center</a><br>
+                    <a href="#" class="text-decoration-none text-white">Documentation</a><br>
+                    <a href="#" class="text-decoration-none text-white">Venues Planner</a><br>
+                    <a href="#" class="text-decoration-none text-white">Forums</a><br>
+                    <a href="#" class="text-decoration-none text-white">Contact Support</a><br>
+                </div>
+                <div class="col-md-2">
+                    <a class="fw-bold text-white">Legal</a><br><br>
+                    <a href="#" class="text-decoration-none text-white">Terms of Service</a><br>
+                    <a href="#" class="text-decoration-none text-white">Privacy Policy</a><br>
+                    <a href="#" class="text-decoration-none text-white">License Agreement</a><br>
+                    <p class="text-white mt-4 fs-2">
+                        <i class='bx bxl-facebook-square'></i>
+                        <i class='bx bxl-instagram'></i>
+                        <i class='bx bxl-twitter'></i>
+                        <i class='bx bxl-linkedin-square'></i>
+                    </p>
+                </div>
+            </div>
+            <hr class="text-white">
+            <p class="text-center text-white"> © 2025 ThemeMarket. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

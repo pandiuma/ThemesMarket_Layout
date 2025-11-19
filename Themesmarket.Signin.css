@@ -1,0 +1,95 @@
+ .auth-container {
+     background: #fff;
+     border-radius: 20px;
+     overflow: hidden;
+     box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+     max-width: 900px;
+     margin: auto;
+ }
+
+ .left-bg {
+     background: linear-gradient(180deg, #4fa8ff, #2979ff);
+     position: relative;
+     height: 100%;
+ }
+
+ .circle {
+     position: absolute;
+     border-radius: 50%;
+     background: #4aa0ff;
+     opacity: 0.9;
+ }
+
+ .circle.big {
+     width: 450px;
+     height: 450px;
+     top: -60px;
+     left: -30px;
+ }
+
+ .circle.mid {
+     width: 300px;
+     height: 300px;
+     bottom: -40px;
+     right: 20px;
+ }
+
+ .circle.small {
+     width: 200px;
+     height: 200px;
+     bottom: 30px;
+     left: -50px;
+ }
+
+ .close-btn {
+     position: absolute;
+     right: 25px;
+     top: 20px;
+     font-size: 26px;
+     cursor: pointer;
+     font-weight: bold;
+ }
+
+ .google-btn {
+     border: 1px solid #ccc;
+     padding: 10px;
+     border-radius: 8px;
+     width: 100%;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     background: #fff;
+ }
+
+ .submit-btn {
+     background: #6BC52D;
+     color: #fff;
+     font-weight: 600;
+     padding: 10px;
+     border-radius: 8px;
+     width: 100%;
+     border: none;
+     box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+ }
+
+ .divider {
+     display: flex;
+     align-items: center;
+     text-align: center;
+     margin: 20px 0;
+ }
+
+ .divider::before,
+ .divider::after {
+     content: '';
+     flex: 1;
+     border-bottom: 1px solid #bbb;
+ }
+
+ .divider:not(:empty)::before {
+     margin-right: .75em;
+ }
+
+ .divider:not(:empty)::after {
+     margin-left: .75em;
+ }
